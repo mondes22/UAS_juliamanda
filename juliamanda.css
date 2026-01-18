@@ -390,24 +390,34 @@ footer {
     margin: 10px 0 40px;
 }
 
-/* GRID 2 BARIS */
+/* GRID 2x2 */
 .review-grid {
     display: grid;
     grid-template-columns: repeat(2, 1fr);
     gap: 30px;
 }
 
-/* CARD REVIEW */
+/* CARD */
 .review-card {
     background: #ffffff;
-    padding: 30px;
+    padding: 30px 25px;
     border-radius: 25px;
     box-shadow: 0 10px 25px rgba(0,0,0,0.1);
 }
 
+/* FOTO BULAT */
+.review-photo {
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+    object-fit: cover;
+    margin-bottom: 10px;
+    border: 3px solid #f3c6d3;
+}
+
 .stars {
     color: #f4b400;
-    font-size: 20px;
+    font-size: 18px;
     margin-bottom: 10px;
 }
 
@@ -418,8 +428,8 @@ footer {
 }
 
 .review-card h4 {
-    color: #b76e79;
     margin: 0;
+    color: #b76e79;
 }
 
 /* RESPONSIVE */
@@ -474,4 +484,35 @@ body.dark .review-card,
 body.dark .package-card,
 body.dark .register-box {
     background: #333;
+}
+
+/* CAROUSEL */
+.carousel {
+    width: 100%;
+    background: linear-gradient(to right, #f3c6d3, #e6e6e6);
+    padding: 30px 0;
+}
+
+.carousel-container {
+    width: 90%;
+    max-width: 1000px;
+    margin: auto;
+    overflow: hidden;
+    border-radius: 25px;
+    position: relative;
+}
+
+.slide {
+    display: none;
+}
+
+.slide.active {
+    display: block;
+}
+
+.slide img {
+    width: 100%;
+    height: 350px;
+    object-fit: cover;
+    border-radius: 25px;
 }
